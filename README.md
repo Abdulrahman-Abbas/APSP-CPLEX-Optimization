@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This academic project studies optimization approaches for the **All-Pairs Shortest Paths (APSP)** problem using Python and IBM ILOG CPLEX.
+This academic project studies optimization approaches for the **(APSP)** problem using Python and IBM ILOG CPLEX.
 
 **Our implementation work focuses on two Bounded models:**
 
